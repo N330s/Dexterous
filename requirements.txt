@@ -4,6 +4,8 @@ pyyaml
 scikit-learn
 tqdm
 pillow
+torch
+torchvision
 ultralytics
 transformers
 open_clip_torch
