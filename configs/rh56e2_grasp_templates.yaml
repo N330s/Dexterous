@@ -1,0 +1,53 @@
+power_grasp:
+  preshape: all_fingers_open_power
+  active_fingers: [thumb, index, middle, ring, little]
+  approach: palm_aligned_to_object_center
+  closing_policy: close_all_until_contact_or_joint_limit
+
+precision_grasp:
+  preshape: thumb_index_precision_open
+  active_fingers: [thumb, index]
+  approach: align_thumb_index_with_target_feature
+  closing_policy: close_thumb_index_until_contact
+
+circular_grasp:
+  preshape: curved_fingers_disk_ready
+  active_fingers: [thumb, index, middle, ring, little]
+  approach: normal_to_circular_face_or_rim
+  closing_policy: close_distributed_until_contact
+
+prismatic_grasp:
+  preshape: parallel_fingers_open
+  active_fingers: [thumb, index, middle, ring, little]
+  approach: side_grasp_along_prismatic_axis
+  closing_policy: close_opposing_digits_until_contact
+
+medium_wrap_grasp:
+  preshape: medium_wrap_open
+  active_fingers: [thumb, index, middle, ring, little]
+  approach: side_or_front_side
+  closing_policy: wrap_until_contact_or_joint_limit
+
+sphere_grasp:
+  preshape: spherical_open_hand
+  active_fingers: [thumb, index, middle, ring, little]
+  approach: palm_to_sphere_center
+  closing_policy: distributed_close_around_sphere
+
+tripod_grasp:
+  preshape: thumb_index_middle_open
+  active_fingers: [thumb, index, middle]
+  approach: align_three_digits_with_object_center
+  closing_policy: close_thumb_index_middle_until_contact
+
+thumb_multi_finger_grasp:
+  preshape: thumb_opposition_multi_finger_open
+  active_fingers: [thumb, index, middle]
+  approach: thumb_opposed_to_supporting_fingers
+  closing_policy: close_thumb_against_supporting_fingers
+
+light_tool_grasp:
+  preshape: light_tool_precision_open
+  active_fingers: [thumb, index, middle]
+  approach: align_with_tool_handle_axis
+  closing_policy: gentle_close_until_contact

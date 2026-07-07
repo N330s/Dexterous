@@ -1,0 +1,14 @@
+{
+  "best_metrics": {
+    "binary_cross_entropy": 0.33293190598487854,
+    "loss": 0.33293184638023376,
+    "macro_f1_top1": 0.19651564670549912,
+    "mean_average_precision": 0.8204861483225088,
+    "top1_accuracy": 0.884,
+    "top2_accuracy": 0.9253333333333333
+  },
+  "checkpoint": "outputs\\checkpoints\\dinov2_grasp_mlp_taxonomy9\\best.pt",
+  "encoder": "dinov2_vits14",
+  "feature_dir": "outputs\\features\\dinov2_small_bop_ycbv_taxonomy9",
+  "selection_metric": "mean_average_precision"
+}

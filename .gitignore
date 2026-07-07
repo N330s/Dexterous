@@ -1,0 +1,70 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tool/cache state
+Ultralytics/
+runs/
+
+# Datasets and downloaded external sources
+data/
+external/
+
+# Generated artifacts. Keep only the small inference checkpoint needed by
+# scripts/run_camera_grasp_inference.py.
+outputs/
+!outputs/
+!outputs/checkpoints/
+!outputs/checkpoints/dinov2_grasp_mlp_external_ai_visual_v1/
+!outputs/checkpoints/dinov2_grasp_mlp_external_ai_visual_v1/best.pt
+!outputs/checkpoints/dinov2_grasp_mlp_external_ai_visual_v1/summary.json
+
+# Local inference outputs / ROS handoff files
+outputs/camera_grasp_inference/
+outputs/ros/
+outputs/demos/
+outputs/manual_label_pack/
+outputs/reports/
+outputs/crops/
+outputs/features/
+outputs/predictions/
+outputs/reference/
+outputs/yolo/
+
+# Model weights: keep the lightweight YOLO detector used by inference, ignore
+# extra downloaded/training weights.
+*.pt
+!yolo11n.pt
+!outputs/checkpoints/dinov2_grasp_mlp_external_ai_visual_v1/best.pt
+
+# Archives / large exports
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.onnx

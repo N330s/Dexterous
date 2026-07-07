@@ -1,0 +1,40 @@
+experiment_name: ycb_affordance_grasp_type_v1
+num_classes: 5
+classes:
+  - power_grasp
+  - precision_grasp
+  - circular_grasp
+  - prismatic_grasp
+  - medium_wrap_grasp
+  - sphere_grasp
+  - tripod_grasp
+  - thumb_multi_finger_grasp
+  - light_tool_grasp
+
+input:
+  image_size: 224
+  use_object_crop: true
+  use_object_mask: false
+  use_object_id: true
+  use_geometry_features: true
+
+model:
+  visual_encoder: dinov2_small
+  freeze_encoder_epochs: 5
+  classifier_hidden_dim: 512
+  dropout: 0.2
+
+training:
+  loss: bce_with_logits
+  optimizer: adamw
+  lr_head: 1.0e-3
+  lr_encoder: 1.0e-5
+  batch_size: 64
+  epochs: 30
+  early_stopping_patience: 5
+
+metrics:
+  - top1_accuracy
+  - top2_accuracy
+  - macro_f1
+  - mean_average_precision

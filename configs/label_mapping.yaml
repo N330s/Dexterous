@@ -1,0 +1,38 @@
+coarse_classes:
+  - power_grasp
+  - precision_grasp
+  - circular_grasp
+  - prismatic_grasp
+  - medium_wrap_grasp
+  - sphere_grasp
+  - tripod_grasp
+  - thumb_multi_finger_grasp
+  - light_tool_grasp
+
+fine_to_coarse:
+  large_diameter: prismatic_grasp
+  small_diameter: precision_grasp
+  medium_wrap: medium_wrap_grasp
+  adducted_thumb: thumb_multi_finger_grasp
+  light_tool: light_tool_grasp
+  prismatic_4_finger: prismatic_grasp
+  prismatic_3_finger: prismatic_grasp
+  prismatic_2_finger: prismatic_grasp
+  palmar_pinch: precision_grasp
+  power_disk: circular_grasp
+  power_sphere: sphere_grasp
+  precision_disk: circular_grasp
+  precision_sphere: sphere_grasp
+  tripod: tripod_grasp
+  three_finger_precision: tripod_grasp
+  fixed_hook: power_grasp
+  lateral: thumb_multi_finger_grasp
+  lateral_pinch: thumb_multi_finger_grasp
+  key: thumb_multi_finger_grasp
+  tip_pinch: precision_grasp
+  precision_pinch: precision_grasp
+  sphere_4_finger: sphere_grasp
+
+ignored_or_later:
+  hook: hook_handle
+  handle: hook_handle

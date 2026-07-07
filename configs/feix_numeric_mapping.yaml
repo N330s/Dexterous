@@ -1,0 +1,85 @@
+source_note: >
+  Draft mapping from Feix/GRASP taxonomy numeric IDs into the requested
+  nine-class grasp taxonomy. The source taxonomy is human-grasp oriented;
+  these classes are engineering labels for the current RH56E2 experiments
+  and should be validated against the real hand.
+
+coarse_classes:
+  - power_grasp
+  - precision_grasp
+  - circular_grasp
+  - prismatic_grasp
+  - medium_wrap_grasp
+  - sphere_grasp
+  - tripod_grasp
+  - thumb_multi_finger_grasp
+  - light_tool_grasp
+
+id_to_name:
+  1: large_diameter
+  2: small_diameter
+  3: medium_wrap
+  4: adducted_thumb
+  5: light_tool
+  6: prismatic_4_finger
+  7: prismatic_3_finger
+  8: prismatic_2_finger
+  9: palmar_pinch
+  10: power_disk
+  11: power_sphere
+  12: precision_disk
+  13: precision_sphere
+  14: tripod
+  15: fixed_hook
+  16: lateral
+  17: index_finger_extension
+  18: extension_type
+  19: distal_type
+  20: writing_tripod
+  21: tripod_variation
+  22: parallel_extension
+  23: adduction_grip
+  24: tip_pinch
+  25: lateral_tripod
+  26: sphere_4_finger
+  27: quadpod
+  28: stick
+  29: palmar
+  30: ring
+  31: ventral
+  32: inferior_pincer
+  33: unknown_33
+
+id_to_coarse:
+  1: prismatic_grasp
+  2: precision_grasp
+  3: medium_wrap_grasp
+  4: thumb_multi_finger_grasp
+  5: light_tool_grasp
+  6: prismatic_grasp
+  7: prismatic_grasp
+  8: prismatic_grasp
+  9: precision_grasp
+  10: circular_grasp
+  11: sphere_grasp
+  12: circular_grasp
+  13: sphere_grasp
+  14: tripod_grasp
+  15: power_grasp
+  16: thumb_multi_finger_grasp
+  17: thumb_multi_finger_grasp
+  18: thumb_multi_finger_grasp
+  19: precision_grasp
+  20: tripod_grasp
+  21: tripod_grasp
+  22: thumb_multi_finger_grasp
+  23: thumb_multi_finger_grasp
+  24: precision_grasp
+  25: tripod_grasp
+  26: sphere_grasp
+  27: tripod_grasp
+  28: power_grasp
+  29: power_grasp
+  30: thumb_multi_finger_grasp
+  31: power_grasp
+  32: precision_grasp
